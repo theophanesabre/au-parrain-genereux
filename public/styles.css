@@ -122,7 +122,6 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 
 .category + .category::before,
 .catalogue-menu .product + .product::before,
-.bonbon-range li + li::before,
 .ballotin-formats::before {
   content: "*" / "";
   color: var(--muted);
@@ -319,15 +318,6 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
   margin: 4px auto 6px;
 }
 
-.bonbon-range {
-  display: grid;
-  gap: 4px;
-  margin: 11px 0 16px;
-  color: var(--product-ink);
-  font-size: var(--product-size);
-}
-
-.bonbon-range li + li::before,
 .ballotin-formats::before {
   display: block;
   margin-bottom: 4px;
@@ -374,7 +364,6 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
   .paper { padding-top: clamp(36px, 8svh, 72px); }
 }
 
-.references-title { margin-top: 21px; }
 .bonbon-references {
   display: grid;
   gap: 4px;
