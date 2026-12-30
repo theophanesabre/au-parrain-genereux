@@ -320,6 +320,23 @@ a:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 3px; }
   font: italic 400 .75rem/1.13 var(--serif);
 }
 
+.contact-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+}
+
+.home-paper { position: relative; }
+
+.footer-medallion {
+  position: absolute;
+  inset-inline-end: var(--page-gutter);
+  inset-block-end: 22px;
+  display: block;
+  width: 52px;
+  height: auto;
+}
+
 .contact a { text-decoration-color: var(--line); text-underline-offset: 3px; }
 .contact a:hover { color: var(--orange-ink); text-decoration-color: currentColor; }
 
@@ -395,6 +412,7 @@ a:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 3px; }
 
 @media (max-width: 600px) {
   .paper { padding-top: clamp(36px, 8svh, 72px); }
+  .footer-medallion { width: 34px; }
 }
 
 .bonbon-references {
