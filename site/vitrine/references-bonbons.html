@@ -8,20 +8,19 @@
   <title>Les bonbons — Au Parrain Généreux</title>
   <link rel="icon" href="assets/logo-medaillon.webp" type="image/webp">
   <link rel="preload" href="assets/sorts-mill-goudy.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="assets/menu-bonbons.css">
+  <link rel="stylesheet" href="assets/carte.css">
 </head>
 <body>
   <a class="skip-link" href="#carte">Aller aux bonbons</a>
-  <main class="paper catalogue-paper bonbon-references-paper">
+  <main class="paper catalogue-paper">
     <a class="back-to-card" href="index.html"><span aria-hidden="true">←</span> Menu</a>
     <header class="paper-heading">
-      <h1 class="catalogue-title">Les bonbons</h1>
+      <h1 id="titre-bonbons" class="catalogue-title">Les bonbons</h1>
     </header>
 
     <section id="carte" class="catalogue-menu" aria-labelledby="titre-bonbons" tabindex="-1">
-      <h2 id="titre-bonbons" class="featured-caption">Les références de la maison</h2>
-      <ul id="references-bonbons" class="product-list bonbon-references">
+      <h2 class="featured-caption">Les références de la maison</h2>
+      <ul id="references-bonbons" class="product-list menu-list bonbon-references">
         <li>Baisers d’ange <span class="bonbon-variant">· noir</span></li>
         <li>Bûchettes <span class="bonbon-variant">· noir · lait</span></li>
         <li>Bûchettes fourrées <span class="bonbon-variant">· noir</span></li>
@@ -62,8 +61,10 @@
         <li>Éclats de caramel <span class="bonbon-variant">· noir</span></li>
         <li>Éclats de noisettes <span class="bonbon-variant">· noir · lait</span></li>
       </ul>
-      <a class="featured-product" href="bonbons.html">Voir le menu des bonbons</a><br>
-      <a class="featured-product" href="ballotins.html#boite">Voir les ballotins <span aria-hidden="true">→</span></a>
+      <div class="bonbon-menu-links">
+        <a class="featured-product pen-circle" href="bonbons.html">Voir le menu des bonbons</a>
+        <a class="featured-product pen-circle" href="ballotins.html#boite">Voir les ballotins</a>
+      </div>
     </section>
 
     <footer class="contact">

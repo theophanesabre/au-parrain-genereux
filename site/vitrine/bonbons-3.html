@@ -8,39 +8,37 @@
   <title>Les bonbons, page 3 — Au Parrain Généreux</title>
   <link rel="icon" href="assets/logo-medaillon.webp" type="image/webp">
   <link rel="preload" href="assets/sorts-mill-goudy.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="assets/menu-bonbons.css">
+  <link rel="stylesheet" href="assets/carte.css">
 </head>
 <body>
   <a class="skip-link" href="#carte">Aller aux bonbons</a>
-  <main class="paper catalogue-paper bonbon-menu-paper">
-    <a class="back-to-card" href="index.html">Menu</a>
+  <main class="paper catalogue-paper">
+    <a class="back-to-card" href="index.html"><span aria-hidden="true">←</span> Menu</a>
     <header class="paper-heading">
-      <p class="bonbon-menu-signature">Au Parrain Généreux</p>
       <h1 id="titre-bonbons" class="catalogue-title">Les bonbons</h1>
     </header>
 
     <section id="carte" class="catalogue-menu" aria-labelledby="titre-bonbons" tabindex="-1">
-      <ul class="product-list bonbon-menu-recipes">
-        <li>
-          <h2>Ganache mandarine</h2>
-          <p>Ganache chocolat et alcool de mandarine</p>
+      <ul class="product-list menu-list bonbon-menu-recipes">
+        <li class="product">
+          <h2 class="product-name pen-circle">Ganache mandarine</h2>
+          <p class="product-detail">Ganache chocolat et alcool de mandarine</p>
         </li>
-        <li>
-          <h2>Ganache rhum orange</h2>
-          <p>Ganache et alcool</p>
+        <li class="product">
+          <h2 class="product-name pen-circle">Ganache rhum orange</h2>
+          <p class="product-detail">Ganache et alcool</p>
         </li>
-        <li>
-          <h2>Ganache rhum-Grand Marnier</h2>
-          <p>Crème, chocolat noir et alcool</p>
+        <li class="product">
+          <h2 class="product-name pen-circle">Ganache rhum-Grand Marnier</h2>
+          <p class="product-detail">Crème, chocolat noir et alcool</p>
         </li>
-        <li>
-          <h2>Godet Or</h2>
-          <p>Praliné gianduja</p>
+        <li class="product">
+          <h2 class="product-name pen-circle">Godet Or</h2>
+          <p class="product-detail">Praliné gianduja</p>
         </li>
-        <li>
-          <h2>Italino</h2>
-          <p>Praliné noisette et chocolat blanc</p>
+        <li class="product">
+          <h2 class="product-name pen-circle">Italino</h2>
+          <p class="product-detail">Praliné noisette et chocolat blanc</p>
         </li>
       </ul>
 
@@ -55,9 +53,9 @@
       </nav>
 
       <div class="bonbon-menu-links">
-        <a class="featured-product" id="references-bonbons" href="references-bonbons.html">Toutes les références</a>
-        <a class="featured-product" href="assets/menu-des-bonbons.pdf">Menu à imprimer</a>
-        <a class="featured-product" href="ballotins.html#boite">Voir les ballotins</a>
+        <a class="featured-product pen-circle" id="references-bonbons" href="references-bonbons.html">Toutes les références</a>
+        <a class="featured-product pen-circle" href="assets/menu-des-bonbons.pdf">Menu à imprimer</a>
+        <a class="featured-product pen-circle" href="ballotins.html#boite">Voir les ballotins</a>
       </div>
     </section>
 
@@ -72,7 +70,6 @@
         <a href="tel:+33235423275">02 35 42 32 75</a>
       </address>
     </footer>
-    <img class="footer-medallion" src="assets/logo-medaillon.webp" alt="" width="800" height="792">
   </main>
 </body>
 </html>

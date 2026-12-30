@@ -8,39 +8,37 @@
   <title>Les bonbons, page 5 — Au Parrain Généreux</title>
   <link rel="icon" href="assets/logo-medaillon.webp" type="image/webp">
   <link rel="preload" href="assets/sorts-mill-goudy.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="assets/menu-bonbons.css">
+  <link rel="stylesheet" href="assets/carte.css">
 </head>
 <body>
   <a class="skip-link" href="#carte">Aller aux bonbons</a>
-  <main class="paper catalogue-paper bonbon-menu-paper">
-    <a class="back-to-card" href="index.html">Menu</a>
+  <main class="paper catalogue-paper">
+    <a class="back-to-card" href="index.html"><span aria-hidden="true">←</span> Menu</a>
     <header class="paper-heading">
-      <p class="bonbon-menu-signature">Au Parrain Généreux</p>
       <h1 id="titre-bonbons" class="catalogue-title">Les bonbons</h1>
     </header>
 
     <section id="carte" class="catalogue-menu" aria-labelledby="titre-bonbons" tabindex="-1">
-      <ul class="product-list bonbon-menu-recipes">
-        <li>
-          <h2>Praliné rocher</h2>
-          <p>Amande et noisette</p>
+      <ul class="product-list menu-list bonbon-menu-recipes">
+        <li class="product">
+          <h2 class="product-name pen-circle">Praliné rocher</h2>
+          <p class="product-detail">Amande et noisette</p>
         </li>
-        <li>
-          <h2>Praliné sésame</h2>
-          <p>Praliné au sésame enrobé de chocolat</p>
+        <li class="product">
+          <h2 class="product-name pen-circle">Praliné sésame</h2>
+          <p class="product-detail">Praliné au sésame enrobé de chocolat</p>
         </li>
-        <li>
-          <h2>Praliné spéculoos</h2>
-          <p>Praliné amande, noisette et caramel</p>
+        <li class="product">
+          <h2 class="product-name pen-circle">Praliné spéculoos</h2>
+          <p class="product-detail">Praliné amande, noisette et caramel</p>
         </li>
-        <li>
-          <h2>Privas</h2>
-          <p>Marron et rhum</p>
+        <li class="product">
+          <h2 class="product-name pen-circle">Privas</h2>
+          <p class="product-detail">Marron et rhum</p>
         </li>
-        <li>
-          <h2>Violette mimo</h2>
-          <p>Praliné gianduja, chocolat au lait et noir</p>
+        <li class="product">
+          <h2 class="product-name pen-circle">Violette mimo</h2>
+          <p class="product-detail">Praliné gianduja, chocolat au lait et noir</p>
         </li>
       </ul>
 
@@ -55,9 +53,9 @@
       </nav>
 
       <div class="bonbon-menu-links">
-        <a class="featured-product" id="references-bonbons" href="references-bonbons.html">Toutes les références</a>
-        <a class="featured-product" href="assets/menu-des-bonbons.pdf">Menu à imprimer</a>
-        <a class="featured-product" href="ballotins.html#boite">Voir les ballotins</a>
+        <a class="featured-product pen-circle" id="references-bonbons" href="references-bonbons.html">Toutes les références</a>
+        <a class="featured-product pen-circle" href="assets/menu-des-bonbons.pdf">Menu à imprimer</a>
+        <a class="featured-product pen-circle" href="ballotins.html#boite">Voir les ballotins</a>
       </div>
     </section>
 
@@ -72,7 +70,6 @@
         <a href="tel:+33235423275">02 35 42 32 75</a>
       </address>
     </footer>
-    <img class="footer-medallion" src="assets/logo-medaillon.webp" alt="" width="800" height="792">
   </main>
 </body>
 </html>
