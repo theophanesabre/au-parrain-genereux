@@ -368,6 +368,82 @@ a:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 3px; }
   margin: 4px auto 6px;
 }
 
+.bonbon-menu-paper {
+  position: relative;
+  padding-top: clamp(24px, 5.5svh, 64px);
+}
+
+.bonbon-menu-paper .paper-heading {
+  padding-bottom: clamp(24px, 4.2svh, 42px);
+}
+
+.bonbon-menu-signature {
+  margin-bottom: 5px;
+  font: 400 clamp(1.3rem, 2.7vw, 1.75rem)/1.2 var(--script);
+  -webkit-text-stroke-width: 0;
+}
+
+.bonbon-menu-paper .catalogue-menu { width: min(100%, 530px); }
+
+.bonbon-menu-recipes h2 {
+  font: 800 clamp(.92rem, 1.8vw, 1.04rem)/1.25 var(--display);
+  letter-spacing: .025em;
+  text-transform: uppercase;
+  text-wrap: balance;
+  -webkit-text-stroke-width: 0;
+}
+
+.bonbon-menu-recipes p {
+  margin-top: 4px;
+  color: var(--product-ink);
+  font: 400 1rem/1.35 var(--serif);
+  text-wrap: balance;
+}
+
+.bonbon-menu-recipes li + li::before {
+  content: "*" / "";
+  display: block;
+  margin: 11px auto 9px;
+  color: var(--muted);
+  font: 400 .82rem/1 var(--serif);
+  -webkit-text-stroke-width: 0;
+}
+
+.bonbon-pagination { margin: 14px 0 8px; }
+
+.bonbon-pagination ol {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bonbon-pagination a, .bonbon-pagination [aria-current] {
+  display: grid;
+  place-items: center;
+  min-width: 34px;
+  min-height: 34px;
+  font-size: .95rem;
+  text-underline-offset: .24em;
+}
+
+.bonbon-pagination a { text-decoration-color: var(--line); }
+.bonbon-pagination a:hover { color: var(--orange-ink); text-decoration-color: currentColor; }
+.bonbon-pagination [aria-current] { color: var(--orange-ink); text-decoration: underline; }
+
+.bonbon-menu-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3px 15px;
+}
+
+.bonbon-menu-links a { min-height: 24px; font-size: .875rem; }
+.bonbon-menu-links #references-bonbons { scroll-margin-top: 20px; }
+
 .ballotin-formats::before {
   display: block;
   margin-bottom: 4px;
