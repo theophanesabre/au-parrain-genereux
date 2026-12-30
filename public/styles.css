@@ -377,35 +377,43 @@ a:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 3px; }
   padding-bottom: clamp(24px, 4.2svh, 42px);
 }
 
+:is(.bonbon-menu-paper, .bonbon-references-paper) .catalogue-title {
+  font-size: .875rem;
+  letter-spacing: .1em;
+}
+
+:is(.bonbon-menu-paper, .bonbon-references-paper) .back-to-card { font-size: 1rem; }
+:is(.bonbon-menu-paper, .bonbon-references-paper) .featured-product { font-size: .72rem; }
+
 .bonbon-menu-signature {
   margin-bottom: 5px;
-  font: 400 clamp(1.3rem, 2.7vw, 1.75rem)/1.2 var(--script);
+  font: 400 1.05rem/1.2 var(--script);
   -webkit-text-stroke-width: 0;
 }
 
-.bonbon-menu-paper .catalogue-menu { width: min(100%, 530px); }
+.bonbon-menu-paper .catalogue-menu { width: min(100%, 370px); }
 
 .bonbon-menu-recipes h2 {
-  font: 800 clamp(.92rem, 1.8vw, 1.04rem)/1.25 var(--display);
-  letter-spacing: .025em;
+  font: 800 .69rem/1.28 var(--display);
+  letter-spacing: .085em;
   text-transform: uppercase;
   text-wrap: balance;
   -webkit-text-stroke-width: 0;
 }
 
 .bonbon-menu-recipes p {
-  margin-top: 4px;
+  margin-top: 2px;
   color: var(--product-ink);
-  font: 400 1rem/1.35 var(--serif);
+  font: 400 .72rem/1.28 var(--serif);
   text-wrap: balance;
 }
 
 .bonbon-menu-recipes li + li::before {
   content: "*" / "";
   display: block;
-  margin: 11px auto 9px;
+  margin: 8px auto 7px;
   color: var(--muted);
-  font: 400 .82rem/1 var(--serif);
+  font: 400 .64rem/1 var(--serif);
   -webkit-text-stroke-width: 0;
 }
 
@@ -426,7 +434,7 @@ a:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 3px; }
   place-items: center;
   min-width: 34px;
   min-height: 34px;
-  font-size: .95rem;
+  font-size: .74rem;
   text-underline-offset: .24em;
 }
 
@@ -441,7 +449,7 @@ a:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 3px; }
   gap: 3px 15px;
 }
 
-.bonbon-menu-links a { min-height: 24px; font-size: .875rem; }
+.bonbon-menu-links a { min-height: 24px; }
 .bonbon-menu-links #references-bonbons { scroll-margin-top: 20px; }
 
 .ballotin-formats::before {
@@ -496,6 +504,6 @@ a:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 3px; }
   gap: 4px;
   margin: 8px 0 16px;
   color: var(--product-ink);
-  font-size: var(--product-size);
+  font-size: .72rem;
 }
 .bonbon-variant { color: var(--muted); }
