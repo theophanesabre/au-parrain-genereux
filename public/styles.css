@@ -12,17 +12,24 @@
   font-style: italic;
   font-display: swap;
 }
+@font-face {
+  font-family: "Pinyon Script";
+  src: url("assets/pinyon-script.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
 
 :root {
   --ink: #302a24;
   --product-ink: #57534f;
   --muted: #443d34;
-  --rust: #73402d;
-  --orange-ink: #bd4b0d;
+  --orange-ink: #a43d0b;
+  --orange-rule: #f45e16;
   --paper: #f5ecdf;
   --paper-texture: linear-gradient(90deg, #eee8e0a0, #faf5ef9e 50%, #f5ece391), url("assets/papier-ivoire.webp");
   --line: #7d5e493f;
   --serif: "Sorts Mill Goudy", Georgia, serif;
+  --script: "Pinyon Script", var(--serif);
   --item-size: clamp(1rem, 2vw, 1.28rem);
   --product-size: clamp(.81rem, 1.4vw, .92rem);
   --detail-size: clamp(.78rem, 1.28vw, .87rem);
@@ -42,7 +49,7 @@ body {
 
 h1, h2, h3, p { margin: 0; }
 a { color: inherit; }
-a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 3px; }
 
 .visually-hidden, .skip-link:not(:focus) {
   position: absolute;
@@ -90,24 +97,26 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 
 .paper-subtitle, .catalogue-title {
   font: 400 clamp(1.15rem, 2.45vw, 1.8rem)/1.1 var(--serif);
-  letter-spacing: .045em;
+  letter-spacing: .065em;
   text-transform: uppercase;
 }
 
 .paper-subtitle { font-size: clamp(.95rem, 1.8vw, 1.35rem); }
 
-.paper-subtitle::before {
+.paper-subtitle::before, .catalogue-title::after {
   content: "";
   display: block;
   width: 36px;
-  margin: 0 auto 9px;
-  border-top: 1px solid var(--muted);
+  border-top: 1px solid var(--orange-rule);
 }
+
+.paper-subtitle::before { margin: 0 auto 9px; }
+.catalogue-title::after { margin: 10px auto 0; }
 
 .paper-since {
   margin-top: 7px;
-  font: 400 .69rem/1.3 var(--serif);
-  letter-spacing: .1em;
+  font: 400 clamp(1.35rem, 3vw, 1.65rem)/1.2 var(--script);
+  -webkit-text-stroke-width: 0;
 }
 
 .menu, .catalogue-menu {
@@ -149,7 +158,7 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 }
 
 .category-header::-webkit-details-marker { display: none; }
-.category-header:focus-visible { outline: 2px solid var(--rust); outline-offset: 6px; }
+.category-header:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 6px; }
 .category[open] .category-header { margin-bottom: 11px; }
 
 .category h2 {
@@ -190,7 +199,7 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
   text-underline-offset: .23em;
 }
 
-.featured-product:hover { color: var(--rust); text-decoration-color: currentColor; }
+.featured-product:hover { color: var(--orange-ink); text-decoration-color: currentColor; }
 
 .menu .featured-product {
   padding-block: 0;
@@ -201,7 +210,7 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 }
 
 .menu .featured-product:hover, .menu .featured-product:focus-visible {
-  color: var(--rust);
+  color: var(--orange-ink);
   text-decoration: underline;
 }
 
@@ -289,7 +298,7 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 }
 
 .contact a { text-decoration-color: var(--line); text-underline-offset: 3px; }
-.contact a:hover { color: var(--rust); text-decoration-color: currentColor; }
+.contact a:hover { color: var(--orange-ink); text-decoration-color: currentColor; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -305,12 +314,13 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
   gap: .35rem;
   min-height: 32px;
   color: var(--ink);
-  font-size: .88rem;
-  text-decoration-color: var(--line);
-  text-underline-offset: 3px;
+  font: 400 1.4rem/1.2 var(--script);
+  text-decoration: none;
+  -webkit-text-stroke-width: 0;
 }
 
-.back-to-card:hover { text-decoration-color: currentColor; }
+.back-to-card span { font: 400 .82rem/1 var(--serif); color: var(--orange-ink); }
+.back-to-card:hover { color: var(--orange-ink); }
 
 .catalogue-menu .product { padding-block: 3px; scroll-margin-top: 24px; }
 .catalogue-menu .product + .product::before {
